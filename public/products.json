@@ -1,0 +1,143 @@
+[
+    {
+      "id": 1,
+      "name": "Bamboo Watch",
+      "price": 29.99,
+      "image": "bamboo-watch.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 2,
+      "name": "Black Watch",
+      "price": 59.99,
+      "image": "black-watch.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    },
+    {
+      "id": 3,
+      "name": "Blue Band",
+      "price": 99.99,
+      "image": "blue-band.jpg",
+      "inventoryStatus": "OUTOFSTOCK"
+    },
+    {
+      "id": 4,
+      "name": "Brown Purse",
+      "price": 39.99,
+      "image": "brown-purse.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 5,
+      "name": "Chic Phone Case",
+      "price": 15.99,
+      "image": "chic-phone-case.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    },
+    {
+      "id": 6,
+      "name": "Elegant Glasses",
+      "price": 49.99,
+      "image": "elegant-glasses.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 7,
+      "name": "Leather Wallet",
+      "price": 25.99,
+      "image": "leather-wallet.jpg",
+      "inventoryStatus": "OUTOFSTOCK"
+    },
+    {
+      "id": 8,
+      "name": "Pink Scarf",
+      "price": 19.99,
+      "image": "pink-scarf.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 9,
+      "name": "Sport Shoes",
+      "price": 69.99,
+      "image": "sport-shoes.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    },
+    {
+      "id": 10,
+      "name": "Vintage Hat",
+      "price": 24.99,
+      "image": "vintage-hat.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 11,
+      "name": "Denim Jacket",
+      "price": 79.99,
+      "image": "denim-jacket.jpg",
+      "inventoryStatus": "OUTOFSTOCK"
+    },
+    {
+      "id": 12,
+      "name": "Casual T-Shirt",
+      "price": 12.99,
+      "image": "casual-t-shirt.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 13,
+      "name": "Stylish Backpack",
+      "price": 45.99,
+      "image": "stylish-backpack.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    },
+    {
+      "id": 14,
+      "name": "Wool Sweater",
+      "price": 89.99,
+      "image": "wool-sweater.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 15,
+      "name": "Red Dress",
+      "price": 120.99,
+      "image": "red-dress.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 16,
+      "name": "Canvas Shoes",
+      "price": 35.99,
+      "image": "canvas-shoes.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    },
+    {
+      "id": 17,
+      "name": "Wrist Bands",
+      "price": 5.99,
+      "image": "wrist-bands.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 18,
+      "name": "Laptop Sleeve",
+      "price": 29.99,
+      "image": "laptop-sleeve.jpg",
+      "inventoryStatus": "INSTOCK"
+    },
+    {
+      "id": 19,
+      "name": "Travel Bag",
+      "price": 150.99,
+      "image": "travel-bag.jpg",
+      "inventoryStatus": "OUTOFSTOCK"
+    },
+    {
+      "id": 20,
+      "name": "Gold Necklace",
+      "price": 499.99,
+      "image": "gold-necklace.jpg",
+      "inventoryStatus": "LOWSTOCK"
+    }
+  ]
+  

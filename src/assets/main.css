@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Squada+One&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    
+    /* Font weights */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+    
+    /* Font sizes */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 1.875rem;
+    --text-4xl: 2.25rem;
+  }
+  
+  /* Base styles */
+  body {
+    font-family: var(--font-body);
+    font-weight: var(--font-regular);
+    line-height: 1.5;
+  }
+  
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-bold);
+    line-height: 1.2;
+  }
+  
+  /* Movie titles */
+  .movie-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: var(--font-bold);
+    letter-spacing: -0.02em;
+  }
+  
+  /* Movie descriptions */
+  .movie-description {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: 1.6;
+  }
+  
+  /* Navigation */
+  .nav-item {
+    font-family: var(--font-body);
+    font-weight: var(--font-medium);
+    font-size: var(--text-sm);
+    letter-spacing: 0.02em;
+  }
+  
+  /* Category labels */
+  .category-label {
+    font-family: var(--font-heading);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  /* Ratings and metadata */
+  .movie-meta {
+    font-family: var(--font-body);
+    font-weight: var(--font-medium);
+    font-size: var(--text-sm);
+  }
+
+.p-button{
+    background-color: red;
+    border-radius: 20px;
+}
+
+.p-menubar{
+    border: none;
+}
+
+.p-skeleton::after {
+  content: "";
+  animation: p-skeleton-animation 1.2s infinite;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform: translateX(-100%);
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .1), var(--p-skeleton-animation-background), rgba(255, 255, 255, 0))!important;
+}
+
+.p-tablist-tab-list{
+  background: none !important;
+}
+
+.p-tabpanels{
+  background: none !important;
+}
+
+.p-tabs .p-tablist .p-tablist-content .p-tablist-tab-list{
+  background: none !important;
+  border: none;
+  gap: 3rem;
+  padding: 0 1.1rem;
+}
+
+.p-tabs .p-tablist .p-tablist-content .p-tablist-tab-list button.p-tab{
+  background: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.p-tabs .p-tablist .p-tablist-content .p-tablist-tab-list .p-tab.p-tab-active{
+  background: none !important;
+  border-bottom: 2px #ffdd00 solid;
+  color: #ffdd00;
+  font-weight: bold;
+}
+
+.p-autocomplete{
+  @apply w-full
+}
+
+.p-autocomplete-input{
+  border: 2px solid  !important;
+  background-color: #0000007b !important;
+  letter-spacing: 1px !important;
+  @apply !border-none !w-full h-12 !text-xl
+}
+
+.p-inputtext.p-component.p-inputnumber-input{
+  @apply w-full;
+}
